@@ -1,0 +1,1 @@
+# Fundamentos-IA-e-com-Foco-em-IA-Generativa
